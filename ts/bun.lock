@@ -1,8 +1,9 @@
 {
   "lockfileVersion": 1,
+  "configVersion": 0,
   "workspaces": {
     "": {
-      "name": "@zenbase/llml",
+      "name": "langml",
       "dependencies": {
         "dedent": "^1.6.0",
       },

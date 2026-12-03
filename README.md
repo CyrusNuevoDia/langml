@@ -14,7 +14,7 @@ Make complex contexts composable, maintainable, and reusable.
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
 
 [![PyPI version](https://img.shields.io/pypi/v/zenbase-llml.svg)](https://pypi.org/project/zenbase-llml/)
-[![npm version](https://img.shields.io/npm/v/@zenbase/llml.svg)](https://www.npmjs.com/package/@zenbase/llml)
+[![npm version](https://img.shields.io/npm/v/langml.svg)](https://www.npmjs.com/package/langml)
 [![Crates.io](https://img.shields.io/crates/v/llml.svg)](https://crates.io/crates/llml)
 [![Go Reference](https://pkg.go.dev/badge/github.com/zenbase-ai/llml/go.svg)](https://pkg.go.dev/github.com/zenbase-ai/llml/go)
 
@@ -25,7 +25,7 @@ LLML transforms your nested data structures into well-formatted markup that's op
 📋 [Full Technical Specification](.cursor/rules/spec.mdc) | 🧩 [Compositional Patterns Guide](REACT.md)
 
 ```typescript
-import { llml } from "@zenbase/llml"
+import { llml } from "langml"
 
 // Simple components
 const guardrails = [
@@ -167,7 +167,7 @@ json_output = llml(data, formatters.json)
 ```
 
 ```typescript
-import { llml, formatters } from "@zenbase/llml"
+import { llml, formatters } from "langml"
 
 const data = {
     user: "Alice",
@@ -483,11 +483,11 @@ print(agent_prompt)
 View the [TypeScript README](./ts/README.md).
 
 ```bash
-pnpm add @zenbase/llml # or bun, npm, yarn, etc.
+pnpm add langml # or bun, npm, yarn, etc.
 ```
 
 ```typescript
-import { llml } from '@zenbase/llml';
+import { llml } from 'langml';
 
 // Simple example
 console.log(llml({ task: "analyze", content: "customer feedback" }));
@@ -1034,7 +1034,7 @@ custom_formatters = {
 ```
 
 ```typescript
-import { llml, json } from "@zenbase/llml"
+import { llml, json } from "langml"
 
 // Pretty-printed JSON
 const pretty = llml(data, json(null, 2))

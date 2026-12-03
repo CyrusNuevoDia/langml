@@ -44,7 +44,7 @@ LLML transforms your nested data structures into clean, readable markup that's o
 LLML works like React components for prompts. You build complex prompts from simple, reusable pieces:
 
 ```typescript
-import { llml } from "@zenbase/llml"
+import { llml } from "langml"
 
 // Simple "components"
 const userRole = "Senior Developer"
@@ -126,7 +126,7 @@ When you call `llml(data)`, it:
 The default `vibeXML()` formatters handle common data types:
 
 ```typescript
-import { llml, vibeXML } from "@zenbase/llml"
+import { llml, vibeXML } from "langml"
 
 // Get the default formatters
 const defaultFormatters = vibeXML()
@@ -230,7 +230,7 @@ React has different renderers for browsers vs. native, LLML uses formatters to t
 Formatters are the heart of LLML's flexibility. Each formatter is a `[predicate, formatFunction]` pair:
 
 ```typescript
-import type { Predicate, Formatter } from "@zenbase/llml"
+import type { Predicate, Formatter } from "langml"
 
 // Example: Custom email formatter
 const isEmail: Predicate = (v): v is string => {
@@ -240,7 +240,7 @@ const isEmail: Predicate = (v): v is string => {
 const formatEmail: Formatter = (value: string) => `mailto:${value}`
 
 // Use in custom formatter map
-import { vibeXML } from "@zenbase/llml"
+import { vibeXML } from "langml"
 const customFormatters = vibeXML({
   formatters: [[isEmail, formatEmail]]
 })
@@ -290,7 +290,7 @@ const formatters = vibeXML({
 LLML excels at structuring complex AI contexts from reusable components:
 
 ```typescript
-import { llml } from "@zenbase/llml"
+import { llml } from "langml"
 
 // Define reusable prompt components
 const ROLES = {
@@ -386,7 +386,7 @@ const ragContext = llml({
 The default `vibeXML()` formatters support several options:
 
 ```typescript
-import { vibeXML } from "@zenbase/llml"
+import { vibeXML } from "langml"
 
 // Basic usage (no options)
 llml(data)
@@ -408,7 +408,7 @@ llml(data, vibeXML({
 For specialized data types, create custom formatters:
 
 ```typescript
-import { vibeXML } from "@zenbase/llml"
+import { vibeXML } from "langml"
 
 // Define your data type
 interface CurrencyAmount {
@@ -563,7 +563,7 @@ result = llml({"name": "Arthur", "age": 42})
 
 ```typescript
 // TypeScript
-import { llml } from "@zenbase/llml"
+import { llml } from "langml"
 const result = llml({ name: "Arthur", age: 42 })
 ```
 
@@ -593,7 +593,7 @@ LLML follows these core principles:
 ## Appendix A: Quick Reference
 
 ```typescript
-import { llml, vibeXML } from "@zenbase/llml"
+import { llml, vibeXML } from "langml"
 
 // Basic usage
 llml({ message: "Hello" })                    // <message>Hello</message>
@@ -633,9 +633,9 @@ from zenbase_llml import llml
 result = llml({"key": "value"})
 ```
 
-**TypeScript/JavaScript**: `npm install @zenbase/llml`
+**TypeScript/JavaScript**: `npm install langml`
 ```typescript
-import { llml } from "@zenbase/llml"
+import { llml } from "langml"
 const result = llml({ key: "value" })
 ```
 

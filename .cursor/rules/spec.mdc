@@ -335,7 +335,7 @@ let result = llml(&custom);
 **TypeScript - Formatter Maps with Predicates:**
 ```typescript
 // TypeScript uses Map<predicate, formatter> for type safety and performance
-import { llml, vibeXML } from 'zenbase-llml';
+import { llml, vibeXML } from 'langml';
 
 // Use default VibeXML formatters
 const result = llml({config: {debug: true, timeout: 30}});

@@ -7,7 +7,7 @@ LLML transforms your data into beautifully formatted XML-like markup with zero f
 ## ⚡ Quick Start
 
 ```typescript
-import { llml } from '@zenbase/llml';
+import { llml } from 'langml';
 
 // Simple values
 console.log(llml({ greeting: "Hello World" }));
@@ -69,7 +69,7 @@ yarn install
 LLML uses an extensible formatter system. You can create custom formatters for specialized data types:
 
 ```typescript
-import { llml, vibeXML } from '@zenbase/llml';
+import { llml, vibeXML } from 'langml';
 
 // Custom formatters for domain objects
 class User {
