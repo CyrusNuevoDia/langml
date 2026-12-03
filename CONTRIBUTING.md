@@ -29,9 +29,9 @@ Pull requests are the best way to propose changes to the codebase. We actively w
 
 In short, when you submit code changes, your submissions are understood to be under the same [MIT License](LICENSE) that covers the project. Feel free to contact the maintainers if that's a concern.
 
-## Report bugs using GitHub's [issues](https://github.com/zenbase-ai/llml/issues)
+## Report bugs using GitHub's [issues](https://github.com/CyrusNuevoDia/langml/issues)
 
-We use GitHub issues to track public bugs. Report a bug by [opening a new issue](https://github.com/zenbase-ai/llml/issues/new); it's that easy!
+We use GitHub issues to track public bugs. Report a bug by [opening a new issue](https://github.com/CyrusNuevoDia/langml/issues/new); it's that easy!
 
 ## Write bug reports with detail, background, and sample code
 
@@ -56,7 +56,7 @@ We use GitHub issues to track public bugs. Report a bug by [opening a new issue]
 
 ```bash
 # Clone the repository
-git clone https://github.com/zenbase-ai/llml.git
+git clone https://github.com/CyrusNuevoDia/langml.git
 cd llml
 
 # Install development tools
